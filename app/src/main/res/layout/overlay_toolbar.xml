@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <LinearLayout
+        android:id="@+id/dockRoot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_overlay_dock"
+        android:elevation="12dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="6dp">
+
+        <!-- Drag Handle -->
+        <ImageView
+            android:id="@+id/btnDrag"
+            android:layout_width="36dp"
+            android:layout_height="22dp"
+            android:contentDescription="Arrastar barra"
+            android:padding="2dp"
+            android:src="@drawable/ic_drag" />
+
+        <!-- Recording Status Timer Badge (visible while recording/paused) -->
+        <LinearLayout
+            android:id="@+id/timerBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_overlay_pill"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="7dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="7dp"
+            android:paddingBottom="3dp"
+            android:visibility="gone">
+
+            <View
+                android:id="@+id/recPulseDot"
+                android:layout_width="7dp"
+                android:layout_height="7dp"
+                android:background="@drawable/bg_rec_dot" />
+
+            <TextView
+                android:id="@+id/tvRecTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:fontFamily="monospace"
+                android:text="00:00"
+                android:textColor="@color/text_primary"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Primary Controls Container (switches vertical/horizontal dynamically) -->
+        <LinearLayout
+            android:id="@+id/toolsContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <!-- Recording controls -->
+            <ImageButton
+                android:id="@+id/btnRecord"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Gravar / Parar"
+                android:src="@drawable/ic_record"
+                app:tint="@null" />
+
+            <ImageButton
+                android:id="@+id/btnPause"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Pausar / Retomar"
+                android:src="@drawable/ic_pause"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/div1"
+                style="@style/ToolbarDividerH" />
+
+            <!-- Mode & Annotation Tools -->
+            <ImageButton
+                android:id="@+id/btnPointer"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Cursor (passar clique)"
+                android:src="@drawable/ic_cursor" />
+
+            <ImageButton
+                android:id="@+id/btnBrush"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Pincel"
+                android:src="@drawable/ic_brush" />
+
+            <ImageButton
+                android:id="@+id/btnHighlighter"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Marca-texto"
+                android:src="@drawable/ic_highlighter" />
+
+            <ImageButton
+                android:id="@+id/btnArrow"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Seta"
+                android:src="@drawable/ic_arrow" />
+
+            <ImageButton
+                android:id="@+id/btnLine"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Linha"
+                android:src="@drawable/ic_line" />
+
+            <ImageButton
+                android:id="@+id/btnCircle"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Círculo"
+                android:src="@drawable/ic_circle" />
+
+            <ImageButton
+                android:id="@+id/btnRect"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Retângulo"
+                android:src="@drawable/ic_rect" />
+
+            <ImageButton
+                android:id="@+id/btnText"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Texto"
+                android:src="@drawable/ic_text" />
+
+            <ImageButton
+                android:id="@+id/btnLaser"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Laser"
+                android:src="@drawable/ic_laser"
+                app:tint="@null" />
+
+            <ImageButton
+                android:id="@+id/btnEraser"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Borracha"
+                android:src="@drawable/ic_eraser" />
+
+            <View
+                android:id="@+id/div2"
+                style="@style/ToolbarDividerH" />
+
+            <!-- Style & History -->
+            <FrameLayout
+                android:id="@+id/btnStyle"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_tool_button"
+                android:clickable="true"
+                android:contentDescription="Cor e espessura"
+                android:focusable="true">
+
+                <View
+                    android:id="@+id/colorSwatchDot"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_rec_dot" />
+            </FrameLayout>
+
+            <ImageButton
+                android:id="@+id/btnUndo"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Desfazer"
+                android:src="@drawable/ic_undo" />
+
+            <ImageButton
+                android:id="@+id/btnRedo"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Refazer"
+                android:src="@drawable/ic_redo" />
+
+            <ImageButton
+                android:id="@+id/btnToggleVisibility"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Mostrar / Ocultar desenhos"
+                android:src="@drawable/ic_eye" />
+
+            <ImageButton
+                android:id="@+id/btnClear"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Limpar tudo"
+                android:src="@drawable/ic_clear" />
+
+            <View
+                android:id="@+id/div3"
+                style="@style/ToolbarDividerH" />
+
+            <!-- Dock utility buttons -->
+            <ImageButton
+                android:id="@+id/btnRotate"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Alternar horizontal / vertical"
+                android:src="@drawable/ic_rotate" />
+
+            <ImageButton
+                android:id="@+id/btnCollapse"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Minimizar barra"
+                android:src="@drawable/ic_collapse" />
+
+            <ImageButton
+                android:id="@+id/btnClose"
+                style="@style/ToolbarIconButton"
+                android:contentDescription="Fechar barra"
+                android:src="@drawable/ic_close" />
+
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

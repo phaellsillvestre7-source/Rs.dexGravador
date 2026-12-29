@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:background="@color/bg_surface_elevated"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="10dp">
+
+    <ImageView
+        android:id="@+id/imgThumb"
+        android:layout_width="64dp"
+        android:layout_height="44dp"
+        android:background="@color/bg_obsidian"
+        android:contentDescription="Miniatura"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_video" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvRecName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="middle"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvRecMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btnPlayRec"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:background="@drawable/bg_tool_button"
+        android:contentDescription="@string/action_play"
+        android:padding="7dp"
+        android:src="@drawable/ic_play"
+        app:tint="@color/accent_dex" />
+
+    <ImageButton
+        android:id="@+id/btnShareRec"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_tool_button"
+        android:contentDescription="@string/action_share"
+        android:padding="7dp"
+        android:src="@drawable/ic_share"
+        app:tint="@color/text_primary" />
+
+    <ImageButton
+        android:id="@+id/btnDeleteRec"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_tool_button"
+        android:contentDescription="@string/action_delete"
+        android:padding="7dp"
+        android:src="@drawable/ic_clear"
+        app:tint="@color/accent_rec" />
+
+</LinearLayout>

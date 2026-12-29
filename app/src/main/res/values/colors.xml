@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark studio palette -->
+    <color name="bg_obsidian">#0C0F17</color>
+    <color name="bg_surface">#151926</color>
+    <color name="bg_surface_elevated">#1D2335</color>
+    <color name="bg_overlay_glass">#E6131724</color>
+    <color name="bg_overlay_pill">#EB131724</color>
+    <color name="stroke_subtle">#29324A</color>
+    <color name="stroke_overlay">#40FFFFFF</color>
+
+    <!-- Brand & Accents -->
+    <color name="accent_rec">#FF3B5C</color>
+    <color name="accent_rec_pressed">#D92646</color>
+    <color name="accent_dex">#38BDF8</color>
+    <color name="accent_dex_soft">#1F38BDF8</color>
+    <color name="accent_green">#22C55E</color>
+    <color name="accent_green_soft">#1F22C55E</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_amber_soft">#1FF59E0B</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <!-- Tool highlight -->
+    <color name="tool_active_bg">#3338BDF8</color>
+    <color name="tool_active_rec_bg">#33FF3B5C</color>
+    <color name="ic_launcher_background">#111524</color>
+</resources>

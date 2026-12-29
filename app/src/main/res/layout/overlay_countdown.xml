@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="140dp"
+    android:layout_height="140dp"
+    android:background="@drawable/bg_countdown_circle"
+    android:elevation="20dp">
+
+    <TextView
+        android:id="@+id/tvCountdownNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="sans-serif-black"
+        android:text="3"
+        android:textColor="@color/text_primary"
+        android:textSize="64sp" />
+</FrameLayout>
